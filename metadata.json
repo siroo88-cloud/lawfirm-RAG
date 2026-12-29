@@ -1,0 +1,6 @@
+{
+  "name": "Caseleaf AI",
+  "description": "Legal research workspace for Indian lawyers and students with verified citations, scan reading, and isolated case libraries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

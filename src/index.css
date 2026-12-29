@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-forest-950: #0e241b;
+  --color-forest-900: #143326;
+  --color-forest-800: #1b4332;
+  --color-forest-700: #265943;
+  --color-forest-600: #367056;
+  --color-forest-100: #e5eee8;
+  --color-forest-50: #f2f6f3;
+
+  --color-gold-700: #7f631e;
+  --color-gold-600: #9a7b2c;
+  --color-gold-300: #dec98c;
+  --color-gold-100: #f8f3e4;
+
+  --color-ink-900: #16241c;
+  --color-ink-600: #4a5a50;
+  --color-ink-400: #708076;
+  --color-line: #dfe5e0;
+  --color-canvas: #fbfbf9;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink-900);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-forest-800);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom quiet scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cfd8d1;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b1beb4;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
